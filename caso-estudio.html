@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caso de Estudio | Cómputo en la Nube</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<img src="img/banner.svg" alt="Banner: Cómputo en la Nube" width="1200" height="300">
+<h1>Cómputo en la Nube</h1>
+<h2>Investigación de Programación Web &mdash; Tecnológico de Estudios Superiores de Coacalco</h2>
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="fundamentos.html">1. Fundamentos de la Nube</a>
+<ul><li><a href="fundamentos.html#definicion">1.1 Definición formal (NIST SP 800-145)</a></li>
+<li><a href="fundamentos.html#caracteristicas">1.2 Las 5 características esenciales</a></li>
+<li><a href="fundamentos.html#contraste">1.3 On-Premise vs. Nube</a></li></ul></li>
+<li><a href="servicios.html">2. Modelos de Servicio</a>
+<ul><li><a href="servicios.html#iaas">2.1 IaaS</a></li>
+<li><a href="servicios.html#paas">2.2 PaaS</a></li>
+<li><a href="servicios.html#faas">2.3 FaaS / Serverless</a></li>
+<li><a href="servicios.html#saas">2.4 SaaS y Matriz de Responsabilidad</a></li></ul></li>
+<li><a href="despliegue.html">3. Tipos de Nube</a>
+<ul><li><a href="despliegue.html#publica-privada">3.1 Pública y Privada</a></li>
+<li><a href="despliegue.html#hibrida-comunitaria">3.2 Híbrida y Comunitaria</a></li>
+<li><a href="despliegue.html#multinube">3.3 Multinube y Galería</a></li></ul></li>
+<li><a href="caso-estudio.html">4. Caso de Estudio y Referencias</a>
+<ul><li><a href="caso-estudio.html#caso">4.1 Caso de éxito</a></li></ul></li>
+</ul>
+</nav>
+</header>
+<nav aria-label="Migas de pan">
+<ol>
+<li><a href="index.html">Inicio</a></li>
+<li>Caso de Estudio y Referencias</li>
+</ol>
+</nav>
+<main>
+<section id="caso">
+<h2>4.1 Caso de éxito: Netflix en Amazon Web Services</h2>
+<p><strong>Situación inicial:</strong> En 2008 Netflix sufrió una corrupción grave de su base de datos en sus propios centros de datos, lo que detuvo el envío de DVD durante varios días. Esto motivó a la empresa a dejar de depender de infraestructura propia.</p>
+<p><strong>Solución:</strong> Migró progresivamente sus sistemas a AWS, rediseñando la plataforma como microservicios. La migración se completó alrededor de 2016.</p>
+<p><strong>Resultados:</strong> escalabilidad para atender a cientos de millones de suscriptores, mayor disponibilidad y pago por uso en lugar de comprar hardware para picos de demanda.</p>
+<details>
+<summary>Ver ficha técnica: Netflix en AWS</summary>
+<dialog open id="m-netflix">
+<h4>Ficha técnica: Netflix en AWS</h4>
+<p>Modelo principal: IaaS y servicios administrados de AWS en nube pública; arquitectura de microservicios.</p>
+<p><strong>Proveedores comerciales:</strong> Amazon Web Services (EC2, S3, DynamoDB)</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+<details>
+<summary>Lecciones del caso</summary>
+<ul>
+<li>La elasticidad evita sobredimensionar la infraestructura.</li>
+<li>Los microservicios mejoran la resiliencia.</li>
+<li>Migrar a la nube exige cambios de arquitectura, no solo mover servidores.</li>
+</ul>
+</details>
+</section>
+<section id="referencias">
+<h2>Referencias</h2>
+<ol>
+<li>Mell, P. y Grance, T. (2011). <em>The NIST Definition of Cloud Computing</em> (SP 800-145). NIST.</li>
+<li>Amazon Web Services. <em>Netflix Case Study</em>. aws.amazon.com.</li>
+<li>Netflix Technology Blog. <em>Completing the Netflix Cloud Migration</em> (2016).</li>
+</ol>
+</section>
+</main>
+<footer>
+<hr>
+<p><strong>Autor:</strong> Rojas López Sergio Vaidu<br>
+<strong>Matrícula:</strong> [202420635]<br>
+<strong>Grupo:</strong> 3511 &mdash; Tecnológico de Estudios Superiores de Coacalco<br>
+<strong>Asignatura:</strong> Programación Web &mdash; Mtro. José Luis Camacho Campero<br>
+<strong>Fecha de publicación:</strong> <time datetime="2026-12-07">7 de diciembre de 2026</time></p>
+<p><a href="index.html">Volver al inicio</a> | <a href="fundamentos.html">Fundamentos</a> | <a href="servicios.html">Servicios</a> | <a href="despliegue.html">Tipos de nube</a> | <a href="caso-estudio.html">Caso de estudio</a></p>
+</footer>
+</body>
+</html>

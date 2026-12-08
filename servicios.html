@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modelos de Servicio | Cómputo en la Nube</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<img src="img/banner.svg" alt="Banner: Cómputo en la Nube" width="1200" height="300">
+<h1>Cómputo en la Nube</h1>
+<h2>Investigación de Programación Web &mdash; Tecnológico de Estudios Superiores de Coacalco</h2>
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="fundamentos.html">1. Fundamentos de la Nube</a>
+<ul><li><a href="fundamentos.html#definicion">1.1 Definición formal (NIST SP 800-145)</a></li>
+<li><a href="fundamentos.html#caracteristicas">1.2 Las 5 características esenciales</a></li>
+<li><a href="fundamentos.html#contraste">1.3 On-Premise vs. Nube</a></li></ul></li>
+<li><a href="servicios.html">2. Modelos de Servicio</a>
+<ul><li><a href="servicios.html#iaas">2.1 IaaS</a></li>
+<li><a href="servicios.html#paas">2.2 PaaS</a></li>
+<li><a href="servicios.html#faas">2.3 FaaS / Serverless</a></li>
+<li><a href="servicios.html#saas">2.4 SaaS y Matriz de Responsabilidad</a></li></ul></li>
+<li><a href="despliegue.html">3. Tipos de Nube</a>
+<ul><li><a href="despliegue.html#publica-privada">3.1 Pública y Privada</a></li>
+<li><a href="despliegue.html#hibrida-comunitaria">3.2 Híbrida y Comunitaria</a></li>
+<li><a href="despliegue.html#multinube">3.3 Multinube y Galería</a></li></ul></li>
+<li><a href="caso-estudio.html">4. Caso de Estudio y Referencias</a>
+<ul><li><a href="caso-estudio.html#caso">4.1 Caso de éxito</a></li></ul></li>
+</ul>
+</nav>
+</header>
+<nav aria-label="Migas de pan">
+<ol>
+<li><a href="index.html">Inicio</a></li>
+<li>Modelos de Servicio</li>
+</ol>
+</nav>
+<main>
+<section id="tarjetas">
+<h2>Tarjetas de modelos de servicio</h2>
+<article>
+<h3>IaaS</h3>
+<img src="img/iaas.svg" alt="Logotipo de IaaS" width="300" height="160">
+<p>Infraestructura como Servicio: servidores virtuales, redes y almacenamiento bajo demanda.</p>
+<p><a href="#iaas">Ver detalle</a></p>
+</article>
+<article>
+<h3>PaaS</h3>
+<img src="img/paas.svg" alt="Logotipo de PaaS" width="300" height="160">
+<p>Plataforma como Servicio: entorno para desarrollar y desplegar apps sin administrar servidores.</p>
+<p><a href="#paas">Ver detalle</a></p>
+</article>
+<article>
+<h3>FaaS / Serverless</h3>
+<img src="img/faas.svg" alt="Logotipo de FaaS / Serverless" width="300" height="160">
+<p>Ejecución de funciones por eventos; se paga por ejecución.</p>
+<p><a href="#faas">Ver detalle</a></p>
+</article>
+<article>
+<h3>SaaS</h3>
+<img src="img/saas.svg" alt="Logotipo de SaaS" width="300" height="160">
+<p>Software como Servicio: aplicaciones completas usadas desde el navegador.</p>
+<p><a href="#saas">Ver detalle</a></p>
+</article>
+</section>
+<section id="iaas">
+<h2>2.1 Infraestructura como Servicio (IaaS)</h2>
+<p>El proveedor entrega recursos virtualizados de cómputo, almacenamiento y red. El cliente instala y administra el sistema operativo, middleware y aplicaciones. Es ideal para migrar cargas existentes (lift and shift).</p>
+<details>
+<summary>Ver ficha técnica: IaaS</summary>
+<dialog open id="m-iaas">
+<h4>Ficha técnica: IaaS</h4>
+<p>Mayor control y flexibilidad; mayor responsabilidad del cliente. Casos: servidores web, respaldos, entornos de prueba.</p>
+<p><strong>Proveedores comerciales:</strong> Amazon EC2, Microsoft Azure Virtual Machines, Google Compute Engine</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+<section id="paas">
+<h2>2.2 Plataforma como Servicio (PaaS)</h2>
+<p>El proveedor administra infraestructura, sistema operativo y runtime; el desarrollador solo se ocupa del código y los datos. Acelera el desarrollo y el despliegue.</p>
+<details>
+<summary>Ver ficha técnica: PaaS</summary>
+<dialog open id="m-paas">
+<h4>Ficha técnica: PaaS</h4>
+<p>Incluye entornos de ejecución, bases de datos administradas y herramientas de despliegue continuo.</p>
+<p><strong>Proveedores comerciales:</strong> AWS Elastic Beanstalk, Google App Engine, Azure App Service, Heroku</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+<section id="faas">
+<h2>2.3 Función como Servicio (FaaS / Serverless)</h2>
+<p>El código se divide en funciones que se ejecutan en respuesta a eventos (una petición HTTP, un archivo subido). No se administran servidores y el cobro es por ejecución y tiempo de uso.</p>
+<details>
+<summary>Ver ficha técnica: FaaS</summary>
+<dialog open id="m-faas">
+<h4>Ficha técnica: FaaS</h4>
+<p>Escala automáticamente a cero cuando no hay uso. Limitaciones: tiempo máximo de ejecución y arranques en frío.</p>
+<p><strong>Proveedores comerciales:</strong> AWS Lambda, Azure Functions, Google Cloud Functions</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+<section id="saas">
+<h2>2.4 Software como Servicio (SaaS) y Matriz de Responsabilidad</h2>
+<p>El usuario consume la aplicación completa por internet, sin instalar ni mantener nada. El proveedor gestiona todo el stack.</p>
+<table border="1">
+<caption>Matriz de Responsabilidad Compartida</caption>
+<thead><tr><th scope="col">Capa</th><th scope="col">On-Premise</th><th scope="col">IaaS</th><th scope="col">PaaS</th><th scope="col">FaaS</th><th scope="col">SaaS</th></tr></thead>
+<tbody>
+<tr><th scope="row">Aplicación y datos</th><td>Cliente</td><td>Cliente</td><td>Cliente</td><td>Cliente</td><td>Proveedor / Cliente (datos)</td></tr>
+<tr><th scope="row">Runtime / Middleware</th><td>Cliente</td><td>Cliente</td><td>Proveedor</td><td>Proveedor</td><td>Proveedor</td></tr>
+<tr><th scope="row">Sistema operativo</th><td>Cliente</td><td>Cliente</td><td>Proveedor</td><td>Proveedor</td><td>Proveedor</td></tr>
+<tr><th scope="row">Virtualización</th><td>Cliente</td><td>Proveedor</td><td>Proveedor</td><td>Proveedor</td><td>Proveedor</td></tr>
+<tr><th scope="row">Servidores, almacenamiento y red</th><td>Cliente</td><td>Proveedor</td><td>Proveedor</td><td>Proveedor</td><td>Proveedor</td></tr>
+</tbody>
+</table>
+<details>
+<summary>Ver ficha técnica: SaaS</summary>
+<dialog open id="m-saas">
+<h4>Ficha técnica: SaaS</h4>
+<p>Acceso por suscripción desde el navegador, actualizaciones automáticas, sin mantenimiento por parte del usuario.</p>
+<p><strong>Proveedores comerciales:</strong> Google Workspace, Microsoft 365, Salesforce, Dropbox</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+</main>
+<footer>
+<hr>
+<p><strong>Autor:</strong> Rojas López Sergio Vaidu<br>
+<strong>Matrícula:</strong> [202420635]<br>
+<strong>Grupo:</strong> 3511 &mdash; Tecnológico de Estudios Superiores de Coacalco<br>
+<strong>Asignatura:</strong> Programación Web &mdash; Mtro. José Luis Camacho Campero<br>
+<strong>Fecha de publicación:</strong> <time datetime="2026-12-07">7 de diciembre de 2026</time></p>
+<p><a href="index.html">Volver al inicio</a> | <a href="fundamentos.html">Fundamentos</a> | <a href="servicios.html">Servicios</a> | <a href="despliegue.html">Tipos de nube</a> | <a href="caso-estudio.html">Caso de estudio</a></p>
+</footer>
+</body>
+</html>

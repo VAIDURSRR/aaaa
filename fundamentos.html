@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fundamentos | Cómputo en la Nube</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<img src="img/banner.svg" alt="Banner: Cómputo en la Nube" width="1200" height="300">
+<h1>Cómputo en la Nube</h1>
+<h2>Investigación de Programación Web &mdash; Tecnológico de Estudios Superiores de Coacalco</h2>
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="fundamentos.html">1. Fundamentos de la Nube</a>
+<ul><li><a href="fundamentos.html#definicion">1.1 Definición formal (NIST SP 800-145)</a></li>
+<li><a href="fundamentos.html#caracteristicas">1.2 Las 5 características esenciales</a></li>
+<li><a href="fundamentos.html#contraste">1.3 On-Premise vs. Nube</a></li></ul></li>
+<li><a href="servicios.html">2. Modelos de Servicio</a>
+<ul><li><a href="servicios.html#iaas">2.1 IaaS</a></li>
+<li><a href="servicios.html#paas">2.2 PaaS</a></li>
+<li><a href="servicios.html#faas">2.3 FaaS / Serverless</a></li>
+<li><a href="servicios.html#saas">2.4 SaaS y Matriz de Responsabilidad</a></li></ul></li>
+<li><a href="despliegue.html">3. Tipos de Nube</a>
+<ul><li><a href="despliegue.html#publica-privada">3.1 Pública y Privada</a></li>
+<li><a href="despliegue.html#hibrida-comunitaria">3.2 Híbrida y Comunitaria</a></li>
+<li><a href="despliegue.html#multinube">3.3 Multinube y Galería</a></li></ul></li>
+<li><a href="caso-estudio.html">4. Caso de Estudio y Referencias</a>
+<ul><li><a href="caso-estudio.html#caso">4.1 Caso de éxito</a></li></ul></li>
+</ul>
+</nav>
+</header>
+<nav aria-label="Migas de pan">
+<ol>
+<li><a href="index.html">Inicio</a></li>
+<li>Fundamentos de la Nube</li>
+</ol>
+</nav>
+<main>
+<section id="definicion">
+<h2>1.1 Definición formal (NIST SP 800-145)</h2>
+<p>El Instituto Nacional de Estándares y Tecnología de EE. UU. (NIST) define el cómputo en la nube como un modelo que permite acceso ubicuo, conveniente y bajo demanda por red a un conjunto compartido de recursos de cómputo configurables (redes, servidores, almacenamiento, aplicaciones y servicios) que pueden aprovisionarse y liberarse rápidamente con un mínimo esfuerzo de gestión o interacción con el proveedor.</p>
+<p>La definición está compuesta por <strong>5 características esenciales</strong>, <strong>3 modelos de servicio</strong> y <strong>4 modelos de despliegue</strong>.</p>
+<details>
+<summary>Ver ficha técnica: Estándar NIST SP 800-145</summary>
+<dialog open id="m-nist">
+<h4>Ficha técnica: Estándar NIST SP 800-145</h4>
+<p>Publicado en septiembre de 2011 por el NIST. Es la referencia más usada para definir y clasificar el cómputo en la nube.</p>
+<p><strong>Proveedores comerciales:</strong> NIST (organismo de estándares, no comercial)</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+<section id="caracteristicas">
+<h2>1.2 Las 5 características esenciales</h2>
+<details>
+<summary>1. Autoservicio bajo demanda</summary>
+<p>El usuario aprovisiona capacidad de cómputo (servidores, almacenamiento) por sí mismo, sin intervención humana del proveedor.</p>
+</details>
+<details>
+<summary>2. Acceso amplio a la red</summary>
+<p>Los recursos están disponibles por la red y se acceden con mecanismos estándar desde distintos dispositivos (PC, móvil, tablet).</p>
+</details>
+<details>
+<summary>3. Agrupación de recursos (resource pooling)</summary>
+<p>El proveedor sirve a múltiples clientes con recursos compartidos (modelo multi-tenant) asignados dinámicamente según la demanda.</p>
+</details>
+<details>
+<summary>4. Elasticidad rápida</summary>
+<p>Las capacidades se aumentan o reducen rápidamente, a veces de forma automática; para el usuario parecen ilimitadas.</p>
+</details>
+<details>
+<summary>5. Servicio medido</summary>
+<p>El uso se monitorea, controla y reporta, y se paga solo lo que se consume.</p>
+</details>
+
+<h3>Preguntas frecuentes</h3>
+<details>
+<summary>¿Qué es CAPEX y OPEX?</summary>
+<p>CAPEX es el gasto de capital en infraestructura propia; OPEX es el gasto operativo recurrente. La nube traslada el gasto de CAPEX a OPEX.</p>
+</details>
+<details>
+<summary>¿Qué es multi-tenant?</summary>
+<p>Arquitectura donde varios clientes comparten la misma infraestructura con aislamiento lógico entre sus datos.</p>
+</details>
+<details>
+<summary>¿La nube es más segura que on-premise?</summary>
+<p>Depende: el proveedor protege la infraestructura, pero el cliente sigue siendo responsable de sus datos y accesos (responsabilidad compartida).</p>
+</details>
+
+</section>
+<section id="contraste">
+<h2>1.3 Contraste arquitectónico (On-Premise vs. Nube)</h2>
+<table border="1">
+<caption>Comparativo On-Premise vs. Nube</caption>
+<thead><tr><th scope="col">Aspecto</th><th scope="col">On-Premise</th><th scope="col">Nube</th></tr></thead>
+<tbody>
+<tr><th scope="row">Inversión</th><td>CAPEX alto inicial</td><td>OPEX, pago por uso</td></tr>
+<tr><th scope="row">Escalabilidad</th><td>Limitada, requiere comprar hardware</td><td>Elástica y casi inmediata</td></tr>
+<tr><th scope="row">Mantenimiento</th><td>A cargo de la organización</td><td>A cargo del proveedor (según el modelo)</td></tr>
+<tr><th scope="row">Control</th><td>Total sobre hardware y datos</td><td>Compartido con el proveedor</td></tr>
+<tr><th scope="row">Tiempo de despliegue</th><td>Semanas o meses</td><td>Minutos</td></tr>
+</tbody>
+</table>
+<details>
+<summary>Ver ficha técnica: On-Premise vs Nube</summary>
+<dialog open id="m-onprem">
+<h4>Ficha técnica: On-Premise vs Nube</h4>
+<p>On-premise: la infraestructura está en las instalaciones de la organización. Nube: se consume como servicio de un proveedor externo.</p>
+<p><strong>Proveedores comerciales:</strong> AWS, Microsoft Azure, Google Cloud (nube); Dell, HPE, Cisco (hardware on-premise)</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+</main>
+<footer>
+<hr>
+<p><strong>Autor:</strong> Rojas López Sergio Vaidu<br>
+<strong>Matrícula:</strong> [202420635]<br>
+<strong>Grupo:</strong> 3511 &mdash; Tecnológico de Estudios Superiores de Coacalco<br>
+<strong>Asignatura:</strong> Programación Web &mdash; Mtro. José Luis Camacho Campero<br>
+<strong>Fecha de publicación:</strong> <time datetime="2026-12-07">7 de diciembre de 2026</time></p>
+<p><a href="index.html">Volver al inicio</a> | <a href="fundamentos.html">Fundamentos</a> | <a href="servicios.html">Servicios</a> | <a href="despliegue.html">Tipos de nube</a> | <a href="caso-estudio.html">Caso de estudio</a></p>
+</footer>
+</body>
+</html>

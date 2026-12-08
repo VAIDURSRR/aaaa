@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tipos de Nube | Cómputo en la Nube</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<img src="img/banner.svg" alt="Banner: Cómputo en la Nube" width="1200" height="300">
+<h1>Cómputo en la Nube</h1>
+<h2>Investigación de Programación Web &mdash; Tecnológico de Estudios Superiores de Coacalco</h2>
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="fundamentos.html">1. Fundamentos de la Nube</a>
+<ul><li><a href="fundamentos.html#definicion">1.1 Definición formal (NIST SP 800-145)</a></li>
+<li><a href="fundamentos.html#caracteristicas">1.2 Las 5 características esenciales</a></li>
+<li><a href="fundamentos.html#contraste">1.3 On-Premise vs. Nube</a></li></ul></li>
+<li><a href="servicios.html">2. Modelos de Servicio</a>
+<ul><li><a href="servicios.html#iaas">2.1 IaaS</a></li>
+<li><a href="servicios.html#paas">2.2 PaaS</a></li>
+<li><a href="servicios.html#faas">2.3 FaaS / Serverless</a></li>
+<li><a href="servicios.html#saas">2.4 SaaS y Matriz de Responsabilidad</a></li></ul></li>
+<li><a href="despliegue.html">3. Tipos de Nube</a>
+<ul><li><a href="despliegue.html#publica-privada">3.1 Pública y Privada</a></li>
+<li><a href="despliegue.html#hibrida-comunitaria">3.2 Híbrida y Comunitaria</a></li>
+<li><a href="despliegue.html#multinube">3.3 Multinube y Galería</a></li></ul></li>
+<li><a href="caso-estudio.html">4. Caso de Estudio y Referencias</a>
+<ul><li><a href="caso-estudio.html#caso">4.1 Caso de éxito</a></li></ul></li>
+</ul>
+</nav>
+</header>
+<nav aria-label="Migas de pan">
+<ol>
+<li><a href="index.html">Inicio</a></li>
+<li>Tipos de Nube</li>
+</ol>
+</nav>
+<main>
+<section id="tarjetas">
+<h2>Tarjetas de tipos de nube</h2>
+<article>
+<h3>Nube Pública</h3>
+<img src="img/publica.svg" alt="Logotipo de Nube Pública" width="300" height="160">
+<p>Infraestructura de un proveedor compartida por muchos clientes por internet.</p>
+<p><a href="#publica-privada">Ver detalle</a></p>
+</article>
+<article>
+<h3>Nube Privada</h3>
+<img src="img/privada.svg" alt="Logotipo de Nube Privada" width="300" height="160">
+<p>Infraestructura de uso exclusivo de una organización.</p>
+<p><a href="#publica-privada">Ver detalle</a></p>
+</article>
+<article>
+<h3>Nube Híbrida</h3>
+<img src="img/hibrida.svg" alt="Logotipo de Nube Híbrida" width="300" height="160">
+<p>Combinación de nube privada y pública conectadas.</p>
+<p><a href="#hibrida-comunitaria">Ver detalle</a></p>
+</article>
+<article>
+<h3>Nube Comunitaria</h3>
+<img src="img/comunitaria.svg" alt="Logotipo de Nube Comunitaria" width="300" height="160">
+<p>Compartida por organizaciones con intereses comunes.</p>
+<p><a href="#hibrida-comunitaria">Ver detalle</a></p>
+</article>
+<article>
+<h3>Multinube</h3>
+<img src="img/multinube.svg" alt="Logotipo de Multinube" width="300" height="160">
+<p>Uso de servicios de varios proveedores de nube.</p>
+<p><a href="#multinube">Ver detalle</a></p>
+</article>
+</section>
+<section id="publica-privada">
+<h2>3.1 Nube Pública y Nube Privada</h2>
+<h3>Nube Pública</h3>
+<p>Propiedad y operación de un tercero; los recursos se comparten entre clientes. Bajo costo inicial y gran escalabilidad. Ejemplos: AWS, Azure, Google Cloud.</p>
+<details>
+<summary>Ver ficha técnica: Nube Pública</summary>
+<dialog open id="m-publica">
+<h4>Ficha técnica: Nube Pública</h4>
+<p>Pago por uso, sin inversión en hardware, alta disponibilidad global.</p>
+<p><strong>Proveedores comerciales:</strong> AWS, Microsoft Azure, Google Cloud Platform</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+<h3>Nube Privada</h3>
+<p>Infraestructura dedicada a una sola organización, alojada en sus instalaciones o por un tercero. Mayor control, seguridad y cumplimiento normativo.</p>
+<details>
+<summary>Ver ficha técnica: Nube Privada</summary>
+<dialog open id="m-privada">
+<h4>Ficha técnica: Nube Privada</h4>
+<p>Adecuada para banca, gobierno y salud por requisitos de privacidad.</p>
+<p><strong>Proveedores comerciales:</strong> VMware vSphere, OpenStack, Red Hat OpenShift</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+<section id="hibrida-comunitaria">
+<h2>3.2 Nube Híbrida y Nube Comunitaria</h2>
+<h3>Nube Híbrida</h3>
+<p>Integra una nube privada con una pública, permitiendo mover cargas entre ambas. Se usa para datos sensibles en la privada y picos de demanda en la pública.</p>
+<details>
+<summary>Ver ficha técnica: Nube Híbrida</summary>
+<dialog open id="m-hibrida">
+<h4>Ficha técnica: Nube Híbrida</h4>
+<p>Conexión mediante VPN o enlaces dedicados; permite cloud bursting.</p>
+<p><strong>Proveedores comerciales:</strong> AWS Outposts, Azure Arc, Google Anthos</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+<h3>Nube Comunitaria</h3>
+<p>Infraestructura compartida por varias organizaciones con requisitos comunes (seguridad, normativa, misión), como universidades o instituciones de gobierno.</p>
+<details>
+<summary>Ver ficha técnica: Nube Comunitaria</summary>
+<dialog open id="m-comunitaria">
+<h4>Ficha técnica: Nube Comunitaria</h4>
+<p>Costos repartidos entre los miembros de la comunidad.</p>
+<p><strong>Proveedores comerciales:</strong> AWS GovCloud, Azure Government</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+</section>
+<section id="multinube">
+<h2>3.3 Estrategia Multinube y Galería de Arquitecturas</h2>
+<p>La estrategia multinube usa servicios de dos o más proveedores para evitar la dependencia de un solo proveedor (vendor lock-in), mejorar la resiliencia y elegir el mejor servicio para cada necesidad.</p>
+<details>
+<summary>Ver ficha técnica: Multinube</summary>
+<dialog open id="m-multinube">
+<h4>Ficha técnica: Multinube</h4>
+<p>Requiere herramientas de gestión unificada y mayor capacidad técnica del equipo.</p>
+<p><strong>Proveedores comerciales:</strong> AWS + Azure + Google Cloud; Terraform y Kubernetes como apoyo</p>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+</details>
+<table border="1">
+<caption>Cuadro Comparativo de Modelos de Despliegue</caption>
+<thead><tr><th scope="col">Modelo</th><th scope="col">Propietario</th><th scope="col">Costo</th><th scope="col">Control</th><th scope="col">Seguridad</th><th scope="col">Ejemplo</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pública</th><td>Proveedor</td><td>Bajo</td><td>Bajo</td><td>Compartida</td><td>AWS</td></tr>
+<tr><th scope="row">Privada</th><td>Organización</td><td>Alto</td><td>Alto</td><td>Alta</td><td>OpenStack</td></tr>
+<tr><th scope="row">Híbrida</th><td>Mixto</td><td>Medio</td><td>Medio-Alto</td><td>Alta en datos críticos</td><td>Azure Arc</td></tr>
+<tr><th scope="row">Comunitaria</th><td>Grupo de organizaciones</td><td>Medio</td><td>Medio</td><td>Alta</td><td>AWS GovCloud</td></tr>
+<tr><th scope="row">Multinube</th><td>Varios proveedores</td><td>Variable</td><td>Medio</td><td>Depende de la gestión</td><td>AWS + Azure</td></tr>
+</tbody>
+</table>
+<h3>Galería de arquitecturas</h3>
+<figure>
+<a href="img/diagrama-hibrida.svg"><img src="img/diagrama-hibrida.svg" alt="Topología de nube híbrida" width="400" height="225"></a>
+<figcaption>Topología de nube híbrida (<a href="img/diagrama-hibrida.svg">abrir en tamaño completo</a>)</figcaption>
+</figure>
+<figure>
+<a href="img/diagrama-serverless.svg"><img src="img/diagrama-serverless.svg" alt="Flujo Serverless" width="400" height="225"></a>
+<figcaption>Flujo Serverless (<a href="img/diagrama-serverless.svg">abrir en tamaño completo</a>)</figcaption>
+</figure>
+<figure>
+<a href="img/diagrama-multitenant.svg"><img src="img/diagrama-multitenant.svg" alt="Aislamiento multi-tenant" width="400" height="225"></a>
+<figcaption>Aislamiento multi-tenant (<a href="img/diagrama-multitenant.svg">abrir en tamaño completo</a>)</figcaption>
+</figure>
+
+</section>
+</main>
+<footer>
+<hr>
+<p><strong>Autor:</strong> Rojas López Sergio Vaidu<br>
+<strong>Matrícula:</strong> [202420635]<br>
+<strong>Grupo:</strong> 3511 &mdash; Tecnológico de Estudios Superiores de Coacalco<br>
+<strong>Asignatura:</strong> Programación Web &mdash; Mtro. José Luis Camacho Campero<br>
+<strong>Fecha de publicación:</strong> <time datetime="2026-12-07">7 de diciembre de 2026</time></p>
+<p><a href="index.html">Volver al inicio</a> | <a href="fundamentos.html">Fundamentos</a> | <a href="servicios.html">Servicios</a> | <a href="despliegue.html">Tipos de nube</a> | <a href="caso-estudio.html">Caso de estudio</a></p>
+</footer>
+</body>
+</html>
